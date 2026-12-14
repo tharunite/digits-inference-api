@@ -1,0 +1,159 @@
+{
+  "version": "digits-logreg-1.0.0",
+  "dataset": "sklearn.datasets.load_digits (8x8 grayscale digits, 1797 images)",
+  "features": 64,
+  "feature_spec": {
+    "name": "pixels",
+    "length": 64,
+    "range": [
+      0,
+      255
+    ],
+    "layout": "8x8 row-major",
+    "note": "dataset values are 0-16 and are multiplied by 255/16 at train time"
+  },
+  "classes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "n_train": 1437,
+  "n_test": 360,
+  "test_accuracy": 0.9667,
+  "confusion_matrix": [
+    [
+      36,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      35,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      34,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      37,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      34,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      36,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      35,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      36,
+      0,
+      0
+    ],
+    [
+      0,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      30,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      35
+    ]
+  ],
+  "train_seconds": 0.023,
+  "model_bytes": 7132,
+  "trained_at": "2026-12-14T11:08:03+00:00",
+  "sklearn_version": "1.7.2",
+  "numpy_version": "2.2.6",
+  "python_version": "3.10.12",
+  "seed": 0
+}

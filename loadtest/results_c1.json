@@ -1,0 +1,30 @@
+{
+  "label": "c1",
+  "concurrency": 1,
+  "requests": 5034,
+  "ok": 5034,
+  "errors": 0,
+  "error_rate": 0.0,
+  "elapsed_s": 15.001,
+  "throughput_rps": 335.6,
+  "client_latency_ms": {
+    "min": 2.26,
+    "mean": 2.95,
+    "p50": 2.88,
+    "p90": 3.28,
+    "p95": 3.55,
+    "p99": 4.69,
+    "max": 15.25
+  },
+  "server_inference_ms": {
+    "mean": 0.573,
+    "p50": 0.56,
+    "p95": 0.667,
+    "p99": 0.922
+  },
+  "sample_errors": [],
+  "batch_size": 1,
+  "url": "http://127.0.0.1:8000/predict",
+  "duration_s": 15.0,
+  "warmup_requests": 10
+}

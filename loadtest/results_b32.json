@@ -1,0 +1,31 @@
+{
+  "label": "b32",
+  "concurrency": 4,
+  "requests": 2245,
+  "ok": 2245,
+  "errors": 0,
+  "error_rate": 0.0,
+  "elapsed_s": 10.007,
+  "throughput_rps": 224.3,
+  "client_latency_ms": {
+    "min": 8.91,
+    "mean": 17.7,
+    "p50": 17.37,
+    "p90": 21.11,
+    "p95": 22.33,
+    "p99": 26.12,
+    "max": 75.98
+  },
+  "server_inference_ms": {
+    "mean": 0.864,
+    "p50": 0.571,
+    "p95": 2.684,
+    "p99": 3.963
+  },
+  "sample_errors": [],
+  "batch_size": 32,
+  "url": "http://127.0.0.1:8000/predict/batch",
+  "duration_s": 10.0,
+  "warmup_requests": 10,
+  "throughput_samples_rps": 7177.6
+}
